@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz app</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <img id="bgi" src="https://img.freepik.com/free-psd/3d-rendering-questions-background_23-2151455632.jpg
+" alt="bgi">
+    <div id="container">
+        <div id="home" class="buttons">
+            <h1>Quiz App</h1>
+            <button class="btn" onclick="start()">Play</button>
+            <button class="btn" id="reset" onclick="setHighScore()">Reset High Score (<span id="highScore"></span>)</button>
+        </div>
+    </div>
+    <div id="question-board">
+        <h3 id="ques"></h3>
+        <div id="ans">
+            <button class="options" id="op-0"></button>
+            <button class="options" id="op-1"></button>
+            <button class="options" id="op-2"></button>
+            <button class="options" id="op-3"></button>
+        </div>
+    </div>
+
+    <div id="result-board">
+        <h1>Result</h1>
+        <h2>Score : <span id="score"></span>/10</h2>
+        <button id="OK" onclick="openHome()">OK</button>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

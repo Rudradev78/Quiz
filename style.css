@@ -1,0 +1,108 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {    
+    height: 100vh;
+    width: 100vw;
+    font-family: 'Segoe UI';
+    color: #333;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+#bgi{
+    position: fixed;
+    height: 100vh;
+    width: 100vw;
+    z-index: 0;
+}
+#container {
+    width: 100%;
+    max-width: 80rem;
+    display: flex;
+    justify-content: center;
+    padding: 0 2rem;
+    z-index: 4;
+}
+.buttons{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+h1 {
+    font-size: 4rem;
+    margin-bottom: 2rem;
+}
+
+.btn {
+    font-size: 1.8rem;
+    padding: 1rem 0;
+    width: 20rem;
+    text-align: center;
+    border: 0.1rem ;
+    margin-bottom: 1rem;
+    text-decoration: none;
+    background-color: white;
+    cursor: pointer;
+    border-radius: 4px;
+    transition: all 0.2s;
+    color: rgb(0, 0, 0);
+}
+
+.btn:hover, #OK:hover, #options:hover {
+    color: rgb(98, 255, 0);
+    background: #757575;
+    opacity: 0.5;
+    transform: scale(1.1);
+    box-shadow: 0 0.5rem 1rem rgba(0, 0, 0);
+}
+
+/* Question Board */
+
+#question-board, #result-board{
+    position: fixed;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+    height: 50vh;
+    width: 100vh;
+    background: #ffffff;
+    z-index: 3;
+    opacity: 0;
+}
+
+#result-board{
+    z-index: 2;
+}
+
+#ans{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+    height: 50%;
+    width: 60%;
+}
+
+#options, #OK{
+    height: 50px;
+    width: 70%;
+    justify-self: center;
+    align-self: center;
+    background: #d1d1d1;
+    text-wrap: wrap;
+    border: 0px;
+}
+
+#OK{
+    height: 15%;
+    width: 40%;
+}
